@@ -1,0 +1,56 @@
+body {
+  font-family: 'Exo 2', sans-serif;
+  background-color: #0a0a0f;
+  color: #c8d6e5;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+button {
+  padding: 12px 28px;
+  margin: 20px 0;
+  background: linear-gradient(180deg, #ffe81f 0%, #c9a800 100%);
+  color: #0a0a0f;
+  border: none;
+  border-radius: 4px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+  box-shadow:
+    0 0 8px rgba(255, 232, 31, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.character-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  justify-items: center;
+  padding: 20px 0;
+}
+
+.character-card {
+  font-family: 'Exo 2', sans-serif;
+  background: linear-gradient(145deg, #0d1b2a 0%, #1b2838 100%);
+  border: 1px solid rgba(255, 232, 31, 0.15);
+  border-radius: 8px;
+  width: 100%;
+  max-width: 300px;
+  padding: 24px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
